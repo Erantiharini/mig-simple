@@ -1,0 +1,3 @@
+[submodule "libs/mig-issues"]
+	path = libs/mig-issues
+	url = https://github.com/Erantiharini/mig-issues.git
